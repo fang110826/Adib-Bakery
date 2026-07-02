@@ -1,0 +1,234 @@
+.flash-sale-container {
+  background: linear-gradient(135deg, #fff5e6 0%, #ffe8cc 100%);
+  padding: 40px 20px;
+  margin: 40px 0;
+  border-radius: 15px;
+  border: 2px solid #d4a574;
+  box-shadow: 0 10px 30px rgba(212, 165, 116, 0.2);
+}
+
+.flash-sale-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.flash-sale-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.flash-sale-title h2 {
+  margin: 0;
+  color: #8b4513;
+  font-size: 1.8rem;
+}
+
+.sale-badge {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  animation: pulse-badge 2s infinite;
+}
+
+@keyframes pulse-badge {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.countdown {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.countdown-label {
+  color: #666;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.countdown-timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.time-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.time-value {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #8b4513;
+  min-width: 40px;
+  text-align: center;
+}
+
+.time-label {
+  font-size: 0.7rem;
+  color: #999;
+  text-transform: uppercase;
+}
+
+.separator {
+  color: #d4a574;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.flash-sale-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.flash-sale-item {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.flash-sale-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.flash-sale-image {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.flash-sale-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.flash-sale-item:hover .flash-sale-image img {
+  transform: scale(1.1);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+}
+
+.flash-sale-info {
+  padding: 20px;
+}
+
+.flash-sale-info h4 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.price-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.original-price {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 0.95rem;
+}
+
+.sale-price {
+  color: #ff6b6b;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.btn-flash-add {
+  width: 100%;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.btn-flash-add:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 107, 107, 0.3);
+}
+
+.btn-flash-add:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .flash-sale-container {
+    padding: 30px 15px;
+  }
+
+  .flash-sale-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .flash-sale-title h2 {
+    font-size: 1.4rem;
+  }
+
+  .countdown {
+    align-items: flex-start;
+  }
+
+  .flash-sale-products {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+  }
+
+  .flash-sale-image {
+    height: 150px;
+  }
+
+  .flash-sale-info {
+    padding: 15px;
+  }
+}

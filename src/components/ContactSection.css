@@ -1,0 +1,162 @@
+.contact-section {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f5e6d3 0%, #e8d4b8 100%);
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #d4a574;
+  box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.1);
+}
+
+.contact-form .btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+}
+
+.contact-social {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-social h3 {
+  margin: 0 0 20px 0;
+  text-align: center;
+  color: #8b4513;
+  font-size: 1.5rem;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+}
+
+.social-btn.youtube {
+  background: linear-gradient(135deg, #ff0000, #ff6666);
+}
+
+.social-btn.youtube:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(255, 0, 0, 0.4);
+}
+
+.social-btn.instagram {
+  background: linear-gradient(135deg, #833ab4, #fd1d1d);
+}
+
+.social-btn.instagram:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(253, 29, 29, 0.4);
+}
+
+.social-btn.facebook {
+  background: linear-gradient(135deg, #1877f2, #0a66c2);
+}
+
+.social-btn.facebook:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4);
+}
+
+.social-btn.whatsapp {
+  background: linear-gradient(135deg, #25d366, #20ba61);
+}
+
+.social-btn.whatsapp:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+.social-btn.tiktok {
+  background: linear-gradient(135deg, #000000, #25f4ee);
+}
+
+.social-btn.tiktok:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 40px 15px;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-form,
+  .contact-social {
+    padding: 20px;
+  }
+
+  .social-links {
+    gap: 10px;
+  }
+
+  .social-btn {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}

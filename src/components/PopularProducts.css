@@ -1,0 +1,189 @@
+.popular-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 99;
+}
+
+.popular-modal {
+  position: fixed;
+  right: -400px;
+  top: 0;
+  bottom: 0;
+  width: 400px;
+  background: white;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.2);
+  transition: right 0.3s ease;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-modal.open {
+  right: 0;
+}
+
+.popular-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+}
+
+.popular-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.close-btn {
+  background: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  border: none;
+  padding: 0;
+}
+
+.close-btn:hover {
+  transform: scale(1.2);
+}
+
+.popular-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+.popular-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: white;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.popular-item:hover {
+  background: #f9f7f3;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.popular-image {
+  position: relative;
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+}
+
+.popular-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.popular-badge {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 0 0 8px 0;
+  font-size: 0.7rem;
+  font-weight: bold;
+}
+
+.sold-count {
+  white-space: nowrap;
+}
+
+.popular-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-info h4 {
+  margin: 0 0 6px 0;
+  font-size: 0.9rem;
+  color: #333;
+  line-height: 1.3;
+}
+
+.popular-rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+
+.rating-stars {
+  color: #ffc107;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.rating-value {
+  font-size: 0.8rem;
+  color: #666;
+  font-weight: 600;
+}
+
+.popular-price {
+  margin: 0 0 8px 0;
+  font-size: 0.95rem;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+.btn-add-popular {
+  background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.btn-add-popular:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 69, 19, 0.3);
+}
+
+.popular-footer {
+  padding: 15px 20px;
+  border-top: 1px solid #eee;
+  background: #f9f7f3;
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .popular-modal {
+    width: 100%;
+    right: -100%;
+  }
+
+  .popular-item {
+    flex-direction: column;
+  }
+
+  .popular-image {
+    width: 100%;
+    height: 150px;
+  }
+}
